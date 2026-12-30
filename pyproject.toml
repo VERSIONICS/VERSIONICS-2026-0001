@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "molfuzzy"
+version = "2.0.11"
+description = "Fuzzy preference scoring, consensus diagnostics and angular traversal analysis"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Ruobing Wang"}, {name = "Xingzhi Wang"}]
+dependencies = ["numpy>=1.24"]
+
+[project.urls]
+Repository = "https://github.com/fdhdfgfdfdg/MolFuzzy"
+Issues = "https://github.com/fdhdfgfdfdg/MolFuzzy/issues"
+
+[project.optional-dependencies]
+interop = ["pymcdm>=1.2"]
+
+[project.scripts]
+molfuzzy = "molfuzzy.cli:main"
+
+[tool.setuptools]
+packages = ["molfuzzy"]

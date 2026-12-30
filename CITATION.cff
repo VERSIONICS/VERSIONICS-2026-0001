@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the original MolFuzzy release and identify the build you used."
+type: software
+title: "MolFuzzy"
+version: "2.0.11"
+date-released: "2026-11-03"
+license: MIT
+authors:
+  - given-names: Ruobing
+    family-names: Wang
+  - given-names: Xingzhi
+    family-names: Wang
+doi: "10.5281/zenodo.23913957"
+repository-code: "https://github.com/fdhdfgfdfdg/MolFuzzy"
+url: "https://github.com/fdhdfgfdfdg/MolFuzzy/releases/tag/v2.0.11"
+commit: "df02bbb9e70935b331f63c3be9c5a1e02dfc1851"
